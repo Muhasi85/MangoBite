@@ -1,0 +1,8 @@
+{
+  "appId": "com.mangobite.app",
+  "appName": "mangobite",
+  "webDir": "dist",
+  "server": {
+    "cleartext": true
+  }
+}

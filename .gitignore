@@ -1,0 +1,20 @@
+# Node
+**/node_modules/
+
+# React/Vite
+**/dist/
+
+# Environment
+.env
+
+# Android build
+**/android/.gradle/
+**/android/build/
+**/android/app/build/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
